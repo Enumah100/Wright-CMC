@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Wright Concepts & Management Company</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" type="image/x-icon" href="images/logo.png"/>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="container">
+            <a href="index.html" class="logo">Wright CMC</a>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="service.html">Services</a></li>
+                    <li><a href="portfolio.html">Portfolio</a></li>
+                    <li><a href="contact.html" class="active">Contact Us</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <div class="container">
+                <h1>Get In Touch</h1>
+                <p>We're here to help and answer any question you might have.</p>
+            </div>
+        </section>
+
+        <section class="contact-details">
+            <div class="container">
+                <div class="contact-grid">
+                    <div class="contact-info">
+                        <h3>Contact Information</h3>
+                        <p>
+                            <strong>📍 Office Address:</strong><br>
+                            41 Hawley Street, off Lewis Street, Lagos Island, Lagos State, 23401, Nigeria
+                        </p>
+                        <p>
+                            <strong>📞 Phone:</strong><br>
+                            +234-805-751-6761<br>+234-903-751-2248
+                        </p>
+                        <p>
+                            <strong>📧 Email:</strong><br>
+                            <a href="mailto:wrightcmc@gmail.com">wrightcmc@gmail.com</a><br>
+                            <a href="mailto:wrightcmc@yahoo.ca">wrightcmc@yahoo.ca</a>
+                        </p>
+                    </div>
+                    <div class="contact-map">
+                        <iframe 
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3964.678854497673!2d3.395722315344078!3d6.435773995342713!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x103b8b1e4f4b4f0b%3A0x2d1c0b0d3e5e4e6c!2s41%20Hawley%20St%2C%20Lagos%20Island%2C%20Lagos!5e0!3m2!1sen!2sng!4v1663845941321!5m2!1sen!2sng" 
+                            width="100%" 
+                            height="450" 
+                            style="border:0;" 
+                            allowfullscreen="" 
+                            loading="lazy" 
+                            referrerpolicy="no-referrer-when-downgrade">
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="contact-form-section">
+            <div class="container">
+                <div class="form-footer-grid">
+                    <div class="contact-form-container">
+                        <h3>Send Us a Message</h3>
+                        <form id="contactForm">
+                            <div class="form-group">
+                                <label for="name">Full Name</label>
+                                <input type="text" id="name" name="name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email Address</label>
+                                <input type="email" id="email" name="email" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">Phone Number</label>
+                                <input type="tel" id="phone" name="phone">
+                            </div>
+                            <div class="form-group">
+                                <label for="message">Message</label>
+                                <textarea id="message" name="message" required></textarea>
+                            </div>
+                            <button type="submit" class="btn">Send Message</button>
+                        </form>
+                    </div>
+
+                     <div class="containers">
+      <p>Get In Touch With The Developer<br>I'm always open to discussing new projects or opportunities. Feel free to reach out!</p>
+      
+      <div class="contact-buttons">
+        <a href="mailto:ameedateumah@gmail.com" class="cta-button">Email Me</a>
+        
+        <a href="tel:08133161221" class="cta-button">Call Me</a>
+        
+        <a href="https://wa.me/2348079285352" class="cta-button" target="_blank">Message Me</a>
+      </div>
+      
+      <div class="credit">
+        Designed & Built by Miemie
+      </div>
+    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <div class="container">
+            <p>&copy; 2025 Wright Concepts & Management Company. All Rights Reserved.</p>
+            <p>41 Hawley Street, Lagos Island, Lagos | wrightcmc@gmail.com</p>
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Thank you for your message! We will get back to you soon.');
+            this.reset();
+        });
+    </script>
+
+</body>
+</html>
